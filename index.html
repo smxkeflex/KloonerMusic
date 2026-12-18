@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klooner · Compositor de música para cine, videojuegos y técnico de sonido</title>
+  <meta name="description" content="Klooner (Álvaro) compone música digital para cine, videojuegos e instrumentales, y trabaja como técnico de sonido en eventos y espectáculos. Escucha y contacta.">
+  <meta name="theme-color" content="#0b0b10">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Klooner · Música para cine, videojuegos e instrumentales">
+  <meta property="og:description" content="Compositor de música digital y técnico de sonido. Transformo emociones en sonidos.">
+  <meta property="og:locale" content="es_ES">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Álvaro",
+    "alternateName": "Klooner",
+    "jobTitle": "Compositor de música digital y técnico de sonido",
+    "email": "mailto:Kloonermusic@gmail.com",
+    "knowsAbout": ["Composición musical", "Música para cine", "Música para videojuegos", "Técnico de sonido"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="nav" id="top">
+    <a class="logo" href="#top" aria-label="Klooner, inicio">KLOONER</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <span></span><span></span>
+    </button>
+    <nav id="menu" class="menu">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#musica">Música</a>
+      <a href="#contacto" class="btn btn-small">Contacto</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">Compositor · Técnico de sonido</p>
+        <h1>Transformo emociones<br>en <em>sonido</em>.</h1>
+        <p class="lead">Música digital para cine, videojuegos e instrumentales, donde cada nota tiene un propósito.</p>
+        <div class="hero-cta">
+          <a href="#musica" class="btn">Escuchar</a>
+          <a href="#contacto" class="btn btn-ghost">Trabajemos juntos</a>
+        </div>
+      </div>
+      <div class="eq" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section">
+      <div class="container two-col">
+        <h2 class="section-title"><span>01</span>Sobre mí</h2>
+        <div class="prose">
+          <p class="big">¡Hola! Soy Álvaro, un apasionado de la música y de las infinitas formas en las que nos conecta.</p>
+          <p>Desde siempre he sentido que la música es el único lenguaje que no necesita traducción, y esa magia me inspira a crear piezas que hablen por sí mismas.</p>
+          <p>Soy perfeccionista, detallista y, sobre todo, me encanta trabajar en equipo, porque creo que las mejores creaciones nacen de compartir ideas. Si algo define mi trabajo, es la pasión por transformar emociones en sonidos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title"><span>02</span>Qué hago</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-num">A</div>
+            <h3>Música para cine</h3>
+            <p>Bandas sonoras y ambientes que acompañan la imagen y refuerzan la historia, escena a escena.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">B</div>
+            <h3>Música para videojuegos</h3>
+            <p>Temas, loops y atmósferas pensadas para el ritmo del juego y para la experiencia de quien lo juega.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">C</div>
+            <h3>Instrumentales</h3>
+            <p>Piezas instrumentales originales para proyectos, contenido audiovisual o para escuchar sin más.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">D</div>
+            <h3>Técnico de sonido</h3>
+            <p>Sonido en eventos y espectáculos en directo, cuidando cada detalle para que todo suene perfecto.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MÚSICA -->
+    <section id="musica" class="section">
+      <div class="container">
+        <h2 class="section-title"><span>03</span>Escucha</h2>
+        <div id="player-area" class="players"></div>
+        <p id="music-empty" class="muted" hidden>Nuevos temas muy pronto. Mientras tanto, <a href="#contacto">escríbeme</a> y te paso mi reel.</p>
+        <div id="platforms" class="platforms"></div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section section-contact">
+      <div class="container contact">
+        <h2 class="contact-title">¿Tienes un proyecto?<br><em>Hablemos.</em></h2>
+        <p class="lead">Cuéntame qué necesitas: una banda sonora, música para tu juego o sonido para tu evento.</p>
+        <div class="contact-actions" id="contact-actions"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Klooner</span>
+      <div id="footer-social" class="footer-social"></div>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
