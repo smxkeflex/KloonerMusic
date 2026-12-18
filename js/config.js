@@ -13,7 +13,7 @@ window.KLOONER = {
   social: {
     spotify: "",
     youtube: "",
-    instagram: "",
+    instagram: "https://www.instagram.com/kloonermusic/",
     soundcloud: "",
     tiktok: "",
     bandcamp: ""
