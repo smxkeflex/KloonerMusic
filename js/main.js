@@ -60,6 +60,34 @@
     hasMusic = true;
   }
 
+  // Temas propios (MP3 alojados en la web)
+  var tracks = cfg.tracks || [];
+  if (tracks.length) {
+    var list = el("ol");
+    list.className = "tracklist";
+    tracks.forEach(function (t, i) {
+      var li = el("li");
+      li.className = "track";
+      var head = el("div");
+      head.className = "track-head";
+      head.appendChild(el("span", { "class": "track-num" }, String(i + 1).padStart(2, "0")));
+      head.appendChild(el("span", { "class": "track-title" }, t.title));
+      if (t.tag) head.appendChild(el("span", { "class": "track-tag" }, t.tag));
+      li.appendChild(head);
+      var audio = el("audio", { controls: "", preload: "none", src: t.file });
+      audio.addEventListener("play", function () {
+        document.querySelectorAll(".tracklist audio").forEach(function (a) { if (a !== audio) a.pause(); });
+      });
+      li.appendChild(audio);
+      list.appendChild(li);
+    });
+    var wrapT = el("div");
+    wrapT.className = "player player-tracks";
+    wrapT.appendChild(list);
+    area.appendChild(wrapT);
+    hasMusic = true;
+  }
+
   if (cfg.spotifyEmbed) {
     var m = cfg.spotifyEmbed.match(/open\.spotify\.com\/(?:intl-[a-z]+\/)?(track|album|artist|playlist)\/([A-Za-z0-9]+)/);
     if (m) iframe("https://open.spotify.com/embed/" + m[1] + "/" + m[2] + "?theme=0", "Klooner en Spotify", "player-spotify");

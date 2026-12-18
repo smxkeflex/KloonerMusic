@@ -19,6 +19,10 @@ window.KLOONER = {
     bandcamp: ""
   },
 
+  // Temas propios: sube el MP3 a la carpeta audio/ y añádelo aquí
+  // { title: "Nombre del tema", file: "audio/tema.mp3", tag: "Videojuegos" }
+  tracks: [],
+
   // Reproductor de Spotify: URL de un tema, álbum, artista o playlist
   // ej. "https://open.spotify.com/artist/XXXXXXXX"
   spotifyEmbed: "",
